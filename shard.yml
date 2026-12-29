@@ -1,0 +1,10 @@
+name: ara5928
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Rural Garden & Orchard Guide — Guide to fruit trees by climate and soil (ARA 5928, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5928:
+    main: src/main.cr
